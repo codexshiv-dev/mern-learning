@@ -1,0 +1,219 @@
+/* ==========================================
+   03 - Colors & Units Practice
+========================================== */
+
+body{
+
+    font-family: Arial, sans-serif;
+
+    margin: 20px;
+
+}
+
+h1{
+
+    color: #2563eb;
+
+}
+
+.box{
+
+    width: 300px;
+
+    padding: 20px;
+
+    color: white;
+
+    margin-bottom: 20px;
+
+}
+
+/* =====================
+   Named Color
+===================== */
+
+.named-color{
+
+    background: red;
+
+}
+
+/* =====================
+   HEX
+===================== */
+
+.hex-color{
+
+    background: #2563eb;
+
+}
+
+/* =====================
+   RGB
+===================== */
+
+.rgb-color{
+
+    background: rgb(34,197,94);
+
+}
+
+/* =====================
+   RGBA
+===================== */
+
+.rgba-color{
+
+    background: rgba(239,68,68,0.6);
+
+}
+
+/* =====================
+   HSL
+===================== */
+
+.hsl-color{
+
+    background: hsl(220,80%,55%);
+
+}
+
+/* =====================
+   HSLA
+===================== */
+
+.hsla-color{
+
+    background: hsla(280,80%,60%,0.7);
+
+}
+
+/* =====================
+   Absolute Unit
+===================== */
+
+.px-box{
+
+    width:300px;
+
+    background:orange;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+}
+
+/* =====================
+   Percentage
+===================== */
+
+.percent-box{
+
+    width:80%;
+
+    background:skyblue;
+
+    padding:20px;
+
+    margin-bottom:20px;
+
+}
+
+/* =====================
+   rem
+===================== */
+
+.rem-text{
+
+    font-size:2rem;
+
+    margin:20px 0;
+
+}
+
+/* =====================
+   em
+===================== */
+
+.em-parent{
+
+    font-size:20px;
+
+}
+
+.em-child{
+
+    font-size:2em;
+
+}
+
+/* =====================
+   vw
+===================== */
+
+.vw-box{
+
+    width:50vw;
+
+    background:gold;
+
+    padding:20px;
+
+    margin-top:20px;
+
+}
+
+/* =====================
+   vh
+===================== */
+
+.vh-box{
+
+    height:50vh;
+
+    background:lightgreen;
+
+    margin-top:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* =====================
+   fit-content
+===================== */
+
+.fit-btn{
+
+    width:fit-content;
+
+    padding:10px 20px;
+
+    margin-top:20px;
+
+}
+
+/* =====================
+   Opacity
+===================== */
+
+.opacity-box{
+
+    width:300px;
+
+    background:purple;
+
+    color:white;
+
+    padding:20px;
+
+    opacity:0.5;
+
+    margin-top:20px;
+
+}
