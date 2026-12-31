@@ -19,3 +19,25 @@
     height:50px;
 
 }
+
+/* ==========================================
+   Visibility
+========================================== */
+
+.hide{
+
+    display:none;
+
+}
+
+.invisible{
+
+    visibility:hidden;
+
+}
+
+.transparent{
+
+    opacity:0;
+
+}

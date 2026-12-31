@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Counter</title>
+    <style>
+        .container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 300px;
+            height: 300px;
+            border: 1px solid black;
+            gap: 5px;
+        }
+        .display{
+            background-color: black;
+            width: 100%;
+            color: white;
+            
+
+        }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="display">
+        <h1></h1>
+      </div>
+      <div class="button">
+        <button class="increase" onclick="counter(1)">Increase</button>
+        <button class="decrease" onclick="counter(-1)">Decrease</button>
+      </div>
+    </div>
+
+    <script>
+      //local storage access key and also value;\
+      let count = localStorage.getItem("count") | 0;
+      let display = document.querySelector("h1");
+
+      display.setAttribute("class", "display");
+      display.innerText = count;
+
+      function counter(amount) {
+        if (amount > 0) {
+          console.log("increase");
+          count++;
+          display.innerHTML = count;
+          localStorage.setItem("count", count);
+        } else {
+          count > 0 ? count-- : alert("You have empty or  zero value!");
+          display.innerHTML = count;
+          localStorage.setItem("count", count);
+        }
+      }
+    </script>
+  </body>
+</html>

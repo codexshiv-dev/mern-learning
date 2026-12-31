@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+  </head>
+  <body>
+   <h1>Dashboard - Page</h1>
+
+<div>
+    <%
+        let paidFeeStd = 0;
+        let notPaidFee = 0;
+
+        for (let student of students) {
+            if (student.feesPaid) {
+                paidFeeStd++;
+            } else {
+                notPaidFee++;
+            }
+        }
+    %>
+
+    <h3><a href="/students">Total Students:</a> <%= students.length %></h3>
+
+    <h3>Students who paid fees: <%= paidFeeStd %></h3>
+
+    <h3>Students who haven't paid fees: <%= notPaidFee %></h3>
+</div>
+  </body>
+</html>

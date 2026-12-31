@@ -15454,3 +15454,417 @@ Height Works
 ## opacity:0
 
 (Important interview topic)
+
+# ==========================================================
+# 07-Display
+# ==========================================================
+
+# display:none ⭐⭐⭐⭐⭐
+# visibility:hidden ⭐⭐⭐⭐
+# opacity:0 ⭐⭐⭐⭐
+
+All three make an element invisible, but they behave differently.
+
+---
+
+# 1. display:none ⭐⭐⭐⭐⭐
+
+## Definition
+
+Completely removes the element from the webpage layout.
+
+The browser behaves as if the element does not exist.
+
+---
+
+## Syntax
+
+```css
+display:none;
+```
+
+---
+
+## Browser
+
+```
+Element
+
+↓
+
+display:none
+
+↓
+
+Removed
+
+↓
+
+No Space
+```
+
+---
+
+## Example
+
+```css
+.menu{
+
+    display:none;
+
+}
+```
+
+---
+
+## Common Usage
+
+- Mobile Menu
+- Popup
+- Modal
+- Sidebar
+- Dropdown
+- Toggle Button
+
+---
+
+# 2. visibility:hidden ⭐⭐⭐⭐
+
+## Definition
+
+Hides the element but reserves its space.
+
+---
+
+## Syntax
+
+```css
+visibility:hidden;
+```
+
+---
+
+## Browser
+
+```
+Element
+
+↓
+
+Hidden
+
+↓
+
+Space Reserved
+```
+
+---
+
+## Example
+
+```css
+.box{
+
+    visibility:hidden;
+
+}
+```
+
+---
+
+## Usage
+
+- Hide elements without changing layout.
+- Loading placeholders.
+
+---
+
+# 3. opacity:0 ⭐⭐⭐⭐
+
+## Definition
+
+Makes the element fully transparent.
+
+The element is still present and can still receive clicks.
+
+---
+
+## Syntax
+
+```css
+opacity:0;
+```
+
+---
+
+## Browser
+
+```
+Element
+
+↓
+
+Transparent
+
+↓
+
+Space Exists
+
+↓
+
+Clickable
+```
+
+---
+
+## Example
+
+```css
+.box{
+
+    opacity:0;
+
+}
+```
+
+---
+
+## Common Usage
+
+- Fade Animation
+- Hover Effects
+- Loading Effects
+- Image Overlay
+
+---
+
+# Comparison
+
+| Property | Visible | Space | Clickable |
+|----------|---------|-------|-----------|
+| display:none | ❌ | ❌ | ❌ |
+| visibility:hidden | ❌ | ✅ | ❌ |
+| opacity:0 | ❌ | ✅ | ✅ |
+
+---
+
+# Real Project Usage
+
+## Mobile Navigation
+
+```css
+.menu{
+
+    display:none;
+
+}
+```
+
+---
+
+## Loading Placeholder
+
+```css
+.loading{
+
+    visibility:hidden;
+
+}
+```
+
+---
+
+## Fade Animation
+
+```css
+.fade{
+
+    opacity:0;
+}
+```
+
+---
+
+# Browser Process
+
+```
+Element
+
+↓
+
+display
+
+↓
+
+visibility
+
+↓
+
+opacity
+
+↓
+
+Render
+```
+
+---
+
+# Best Practices
+
+✅ Use
+
+```css
+display:none;
+```
+
+for menus, modals and dropdowns.
+
+---
+
+✅ Use
+
+```css
+opacity
+```
+
+for animations.
+
+---
+
+✅ Use
+
+```css
+visibility:hidden;
+```
+
+only when layout spacing must remain.
+
+---
+
+# Common Mistakes
+
+❌ Using
+
+```css
+opacity:0;
+```
+
+to disable a button.
+
+The button is still clickable.
+
+---
+
+✔ Use
+
+```css
+display:none;
+```
+
+or
+
+```css
+pointer-events:none;
+```
+
+---
+
+# Interview Questions
+
+### Q1. Difference between display:none and visibility:hidden?
+
+display:none
+
+↓
+
+Hidden
+
+No Space
+
+---
+
+visibility:hidden
+
+↓
+
+Hidden
+
+Space Exists
+
+---
+
+### Q2. Difference between visibility:hidden and opacity:0?
+
+visibility:hidden
+
+↓
+
+Not Clickable
+
+opacity:0
+
+↓
+
+Still Clickable
+
+---
+
+### Q3. Which property is mostly used for responsive navigation?
+
+```css
+display:none;
+```
+
+---
+
+# Technical Keywords
+
+- Render
+- Hidden Element
+- Transparent
+- Visibility
+- Layout Space
+
+---
+
+# Quick Cheat Sheet
+
+```
+display:none
+
+↓
+
+Hidden
+
+No Space
+
+------------------
+
+visibility:hidden
+
+↓
+
+Hidden
+
+Space Exists
+
+------------------
+
+opacity:0
+
+↓
+
+Transparent
+
+Space Exists
+
+Clickable
+```
+
+---
+
+# Next
+
+## display:flex ⭐⭐⭐⭐⭐
+
+(The most important CSS topic after Position.)

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nykaa</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      main{
+        background-color: rgb(217, 235, 251);
+        min-height: 100vh;        /*min-height so it expands with content*/
+        width: 100% ; /* 100% is safer than 100vw to avoid unwanted horizontal scrollbars */
+        padding: 20px;
+      }
+
+      .container {
+        display: grid;
+        /* Professional Tip: repeat(auto-fit) makes grids responsive without media queries! */
+        /* grid-template-columns: repeat(auto-fix,minmax(200px,1fr)); */
+        grid-template-columns: repeat(4,1fr);
+        gap: 10px;
+        
+      }
+      .card {
+        
+        height: 300px;
+        background-color: rgb(251, 251, 248);
+        border-radius: 5px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        display: flex;
+        flex-direction: column;
+       
+      }
+      .thumb {
+        width: 100%;
+        height: 220px;
+        margin-bottom: 5px;
+      }
+      .thumb > img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+      }
+      .info {
+        margin: 10px;
+        padding: 2px;
+        width: 100%;
+        
+      }
+     .info h2 {
+        font-size: 18px;
+        font-weight: 600;
+        color: #222;
+      }
+      .info p {
+        font-size: 14px;
+        color: #666;
+      }
+      @media(min-width:400px) and (max-width:700px){
+            .container{
+                grid-template-columns: repeat(3,1fr);
+                background-image: url(https://images.unsplash.com/photo-1782231592083-1f2493394daf?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw1fHx8ZW58MHx8fHx8);
+            }
+          
+        }
+      @media(max-width: 400px){
+        .container{
+          grid-template-columns: repeat(2,1fr);
+        }
+      }
+     
+    </style>
+  </head>
+  <body>
+    <main>
+      <h2>Brands You Will Love</h2>
+      <p>Your Makeup Faves</p>
+      <div class="container">
+        <div class="card">
+          <div class="thumb">
+            <img
+              src="https://images-static.nykaa.com/creatives/a1320314-7c3b-420a-8c5f-1ff87fd69fd3/default.jpg?tr=cm-pad_resize,w-300"
+              alt="ProductImage" />
+          </div>
+          <div class="info">
+            <h2>Free Gifts!</h2>
+            <p>On Orders above 2000</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb">
+            <img
+              src="https://images-static.nykaa.com/creatives/f853e317-a132-4d3d-a752-6bc03d9959b4/default.jpg?tr=cm-pad_resize,w-300"
+              alt="ProductImage" />
+          </div>
+          <div class="info">
+            <h2>Up To 20%</h2>
+            <p>Clean Beauty</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb">
+            <img
+              src="https://images-static.nykaa.com/creatives/d7e7682d-ad71-415e-b7fb-85b98de7d00a/default.jpg?tr=cm-pad_resize,w-300"
+              alt="ProductImage" />
+          </div>
+          <div class="info">
+            <h2>Upto 60% off*</h2>
+            <p>New-Makeup with SPF</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb">
+            <img
+              src="https://images-static.nykaa.com/creatives/85945e5e-3a28-4f84-ae6d-3eefed2cbc15/default.jpg?tr=cm-pad_resize,w-300"
+              alt="ProductImage" />
+          </div>
+          <div class="info">
+            <h2>Flat 10% Off!</h2>
+            <p>On Entire Brand!</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb">
+            <img
+              src="https://images-static.nykaa.com/creatives/a1320314-7c3b-420a-8c5f-1ff87fd69fd3/default.jpg?tr=cm-pad_resize,w-300"
+              alt="ProductImage" />
+          </div>
+          <div class="info">
+            <h2>Free Gifts!</h2>
+            <p>On Orders above 2000</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb">
+            <img
+              src="https://images-static.nykaa.com/creatives/f853e317-a132-4d3d-a752-6bc03d9959b4/default.jpg?tr=cm-pad_resize,w-300"
+              alt="ProductImage" />
+          </div>
+          <div class="info">
+            <h2>Up To 20%</h2>
+            <p>Clean Beauty</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb">
+            <img
+              src="https://images-static.nykaa.com/creatives/d7e7682d-ad71-415e-b7fb-85b98de7d00a/default.jpg?tr=cm-pad_resize,w-300"
+              alt="ProductImage" />
+          </div>
+          <div class="info">
+            <h2>Upto 60% off*</h2>
+            <p>New-Makeup with SPF</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="thumb">
+            <img
+              src="https://images-static.nykaa.com/creatives/85945e5e-3a28-4f84-ae6d-3eefed2cbc15/default.jpg?tr=cm-pad_resize,w-300"
+              alt="ProductImage" />
+          </div>
+          <div class="info">
+            <h2>Flat 10% Off!</h2>
+            <p>On Entire Brand!</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

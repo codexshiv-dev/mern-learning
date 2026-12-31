@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <Style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+        body{
+            background-color: beige;
+
+        }
+       
+        .container{
+            background-color: rgb(208, 190, 168);
+            margin: 50px auto;
+            max-width: 350px;
+            max-height: fit-content;
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 5px;
+            box-shadow: 2px 1px 30px;
+            border-radius: 10px;
+            padding: 10px;
+
+        }
+        .container > div{
+            min-height: 65px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+            font-size: 40px;
+           
+        }
+        .item1{
+            grid-column-start:1;
+            grid-column-end:5;
+            background-color:black;
+            color: wheat;
+            padding-right: 15px;
+           
+            
+
+        }
+        #display{
+            justify-content:flex-end;
+            align-items: center;
+        }
+       .item9{
+         grid-row-start: 3;
+         grid-row-end: 6;
+         grid-column-start: 4;
+         background-color: rgba(245, 122, 7, 0.829);
+       }
+        
+         .item6 , .item7,.item8,.item10,.item11,.item12,.item13,.item14,.item15{
+            background-color: white
+
+         }
+         .item2,.item3,.item4,.item5{
+            background-color: antiquewhite;
+         }
+         .item16,.item17,.item18{
+            background-color: antiquewhite;
+         }
+         .btn{
+           cursor: pointer;
+           user-select: none;
+         }
+
+       
+
+    </Style>
+</head>
+<body>
+    
+    <div class="container">
+         <div class="item1" id="display">0</div>
+      
+       <div class="item2 btn">+</div>
+       <div class="item3 btn">-</div>
+       <div class="item4 btn">*</div>
+       <div class="item5 btn">/</div>
+       <div class="item6 btn">7</div>
+       <div class="item7 btn">8</div>
+       <div class="item8 btn">9</div>
+       <div class="item9 btn"  >=</div>
+       <div class="item10 btn">4</div>
+       <div class="item11 btn">5</div>
+       <div class="item12 btn">6</div>
+       <div class="item13 btn">1</div>
+       <div class="item14 btn">2</div>
+       <div class="item15 btn">3</div>
+       <div class="item16 btn">0</div>
+       <div class="item17 btn">.</div>
+       <div class="item18 btn">AC</div>
+       <div class="item18 btn">X</div>
+
+    </div>
+    
+</div>
+
+<script>
+    let buttons = document.querySelectorAll(".btn");
+    let display = document.querySelector('#display');
+    let total = "";
+    buttons.forEach(button => {
+        button.addEventListener("click",()=>{
+            let value = button.textContent;
+           
+
+            if(value === 'AC'){ 
+              total = "";
+
+              display.innerText = "0"
+            }else if(value == '='){
+                try{
+                    if(total === " ")return ;
+                      total = eval(total);
+                display.innerText = total;
+                }catch (error){
+                    display.innerText = "Error";
+                    total = " ";
+                }
+               
+            }else if( value === "x" || value ==="X"){
+                //slice to remove the last character
+                total = total.slice(0,-1);
+                display.innerText = total === " "? "0 ": total;
+            }
+            else{
+                if(total === " " && value ==="0") return
+                total +=value;
+
+                display.innerText = total;
+               
+            
+            }
+            
+        })
+        
+        
+    });
+
+    
+</script>
+    
+</body>
+</html>

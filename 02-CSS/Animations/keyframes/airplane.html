@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation-AirPlane</title>   
+    <Style>
+        .cloud{
+            background-image: url("https://images.pexels.com/photos/11312500/pexels-photo-11312500.jpeg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 100vh;
+            width: 100vw;
+            position: relative;
+            
+        }
+        img{
+            position: absolute;
+           
+            top: 600px;
+            
+            animation-name:airplane ;
+            animation-direction:normal;
+            animation-iteration-count: infinite;
+           
+            animation-duration: 5s;
+           
+        }
+        @keyframes airplane{
+            from{
+               top: 550px;
+               left: 5px;
+            }to{
+              top:-7px;
+              left: 1050px;
+            }
+        }
+
+    </Style>    
+</head>
+<body>
+    <div class="cloud">
+        <img src="./2940.png" alt="">
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Verdana, sans-serif;
+}
+body{
+    background-color: rgba(128, 128, 128, 0.452);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 500px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color:beige;
+    margin: 50px 30px;
+    padding: 40px 60px;
+    border-radius: 10px;
+}
+.pinterest{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.pinterest .logo{
+    width: 50px;
+    height: 50px;
+    color: aliceblue;
+    background-color: red;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.pinterest .info h2{
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+.pinterest .info  p{
+    font-size: 17px;
+    
+}
+.link{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    width: 400px;
+    cursor: pointer;
+
+}
+.btn{
+  background-color:rgba(233, 223, 223, 0.836);
+  padding: 15px 80px;
+  border-radius: 19px;
+  font-weight: 550;
+  font-size: 15px;
+  
+}
+.app,.email,.google{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    transition: ease-in 0.2s;
+    
+}
+
+.app:hover{
+    background-color: red;
+    color: aliceblue;
+    font-weight: 600;
+
+
+}
+.email:hover{
+    background-color: red;
+    color: aliceblue;
+    font-weight: 600;
+
+}
+.google:hover{
+    background-color: red;
+    color: aliceblue;
+    font-weight: 600;
+
+}
+ .google-logo{
+    background-color: black;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    padding:10px;
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.footer a{
+    text-decoration: none;
+    font-weight: 600;
+    color: black;
+}
+.footer .member{
+    font-weight:400;
+}
+.footer .terms{
+    font-size: 13px;
+}

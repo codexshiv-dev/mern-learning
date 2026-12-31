@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Basic&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    background-color: black;
+    color: white;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    height: 80px;
+    padding: 0 20px;
+    width: 100%;
+    
+
+}
+nav,nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+nav,nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-family: 'Basic', sans-serif;
+    font-size: 18px;
+}
+section{
+    background-color: rgb(209, 208, 206);
+    width: 100%;
+    height: 100%;
+  
+}
+section .container-card{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+section .top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: beige;
+    padding: 15px 15px;
+    
+
+}
+section .top h1{
+    font-weight: lighter;
+}
+section .top .button{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+.content-card{
+    width: 320px;
+    height: fit-content;
+    background-color: white;
+}
+.content-card .thumb{
+    width: 100%;
+    height: 50%;
+    margin-bottom: 9px;
+}
+.thumb img{
+    width: 100%;
+    height: 100%;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+
+}
+.info h2{
+    font-weight: lighter;
+    margin-bottom: 6px;
+    display: -webkit-flex;
+    
+}
+.info p{
+    font-size: 13px;
+    margin-bottom: 50px;
+}
+ .read-more{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.read-more .link{
+    font-size: 14px;
+    color: rgb(83, 83, 83);
+}
+
+.section-2{
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    padding: 50px 65px;
+} 
+.container-card-section2{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: aqua;
+}
+.section-2 .title{
+    color: white;
+    font-size: medium;
+     margin-bottom: 30px;
+}
+
+.section-2 h2{
+    font-weight:lighter;
+    font-size: 38px;
+}
+.section-2 .container{
+    display: flex;
+    flex-direction: column;
+     gap: 10px;
+
+
+}
+.container .card{
+    width: 100px;
+    height: 300;
+    display: flex;
+    color: white;
+    background-color: rgba(42, 43, 43, 0.5);
+
+} 
+.card .thumb{
+    width: 100%;
+    height: 50%;
+}
+.thumb img{
+    width: 100%;
+    height: 100%;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+
+}
+.info h2{
+    font-weight: lighter;
+    margin-bottom: 6px;
+    
+    
+}
+.info p{
+    font-size: 13px;
+    margin-bottom: 50px;
+}

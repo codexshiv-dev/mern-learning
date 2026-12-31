@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body{
+        background-color: rgb(51, 49, 49);
+      }
+      .item {
+        width: 50px;
+        height: 50px;
+        padding: 30px;
+        margin: 10px;
+        background-color: rgb(122, 124, 124);
+      }
+      .boxes {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .box {
+        width: 400px;
+        height: 400px;
+        margin: 10px;
+        padding: 10px;
+        background-color: rgb(22, 22, 22);
+        color: wheat;
+        font-weight: 600;
+        font-size: large;
+        border: 2px dashed white ;
+        border-radius: 20px;
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+        <h1 style="color: wheat;">Tasks</h1>
+      <div draggable="true" class="item">A</div>
+      <div draggable="true" class="item">B</div>
+      <div draggable="true" class="item">C</div>
+    </div>
+    <div class="boxes">
+      <div class="box">To-do</div>
+      <div class="box">Pending</div>
+      <div class="box">Completed</div>
+    </div>
+
+    <script>
+      //select element through give array not give html collection
+      let items = document.querySelectorAll(".item");
+      let dragItem = null;
+      items.forEach((item) => {
+        item.addEventListener("dragstart", () => {
+          dragItem = item;
+        });
+        item.addEventListener("dragend", () => {
+          dragItem = null;
+        });
+      });
+      //another event remove item or paste
+
+      let boxes = document.querySelectorAll(".box");
+
+      boxes.forEach((box) => {
+        box.addEventListener("dragover", (event) => {
+          event.preventDefault();
+        });
+        box.addEventListener("drop", () => {
+          if (dragItem) {
+            box.append(dragItem);
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

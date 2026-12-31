@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>District</title>
+    <style>
+      .container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 10px;
+      }
+      .box {
+        width: 250px;
+        height: 200px;
+        border: 1px solid black;
+        margin-bottom: 10px;
+      }
+      .thumb {
+        max-width: 100%;
+        /* width:100%; */
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <script>
+      // document.getElementsByTagName("body") returns a live HTMLCollection (an array-like object), not a single element. You must target the first item using [0], or use document.body instead.
+      // X Wrong for selecting single element let body = document.getElementsByTagName("body");
+
+      //created empty container
+      let container = document.createElement("div");
+      container.setAttribute("id", "container");
+      document.body.appendChild(container);
+
+      //function create layout structure
+      function CreateCard(imgUrl, title, decs) {
+        let card = document.createElement("div");
+        card.setAttribute("class", "box");
+        
+        let img = document.createElement("img");
+        img.setAttribute("class", "thumb");
+        let h2 = document.createElement("h2");
+        h2.setAttribute("class", "title");
+        let p = document.createElement("p");
+        p.setAttribute("class", "desc");
+
+        //Inject the content and media
+        img.setAttribute("src", imgUrl);
+        h2.innerText = title;
+        p.innerText = decs;
+
+        // Dom method to inject the card
+        card.append(img, h2, p);
+        container.appendChild(card);
+        console.log(container);
+      }
+
+      let movieCard = [
+        {
+          thumb:
+            "https://cdn.district.in/movies-assets/images/cinema/THe-odyssey-3bc50d00-6288-11f1-a890-bfd3109fc6d5.jpg",
+          title: "The Odyssey",
+          desc: "A | English and",
+        },
+        {
+          thumb:
+            "https://cdn.district.in/movies-assets/images/cinema/Evil-Dead-Burn_Poster-0eb5e430-49d1-11f1-a8aa-ef664b57e8ad-bcec1460-5e7c-11f1-bb0a-07766384fec6.jpg",
+          title: "Evil Dead Burn",
+          desc: "A | Hindi and 1 more",
+        },
+        {
+          thumb:
+            "https://cdn.district.in/movies-assets/images/cinema/17811549132914624-0667fb20-6dfc-11f1-9a9b-71d1ad62c0c2.jpg",
+          title: "Welcome to the jungle",
+          desc: "UA16+ | Hindi",
+        },
+        
+        {
+          thumb:
+            "https://cdn.district.in/movies-assets/images/cinema/Moana%20(1)-f886dfb0-2758-11f1-bce5-d1833420b0ab-4b1ad7e0-7506-11f1-9c29-037cae64f1b2-42f58110-76e5-11f1-ab46-555dea0765ba.jpg",
+          title: "Moana (2026)",
+          desc: "UA7+ | Hindi and 1 more",
+        },
+        {
+          thumb:
+            "https://cdn.district.in/movies-assets/images/cinema/17809902306101573-06c720f0-7374-11f1-8b58-b779ed87e983.jpg",
+          title: "Baby Do Die Do",
+          desc: "A | Hindi",
+        },
+      ];
+      movieCard.forEach((element) => {
+        CreateCard(element.thumb, element.title, element.desc);
+      });
+    </script>
+  </body>
+</html>

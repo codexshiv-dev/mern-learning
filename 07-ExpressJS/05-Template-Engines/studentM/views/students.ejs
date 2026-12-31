@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Students-table</title>
+  </head>
+  <body>
+    <h2>Student table:</h2>
+     <a href="/">Back</a>
+    <table border="1"; cellpadding="9">
+      <tr>
+        <th>Student Id</th>
+        <th>Name</th>
+        <th>Course</th>
+        <th>Age</th>
+        <th>Marks</th>
+        <th>Fees Status</th>
+      </tr>
+       <% students.forEach(student=>{%>
+         <tr>
+            <td><%=student.id%></td>
+        <td><a href="/students/<%=student.id%>"><%=student.name%></a></td>
+        <td><%=student.course%></td>
+        <td><%=student.age%></td>
+        <td><%=student.marks>=80?"Excellent":student.marks>=50?"Average":"Needs"%></td>
+        <td><%=student.feespaid?"paid" :"Pending"%></td>
+
+      </tr>
+     <%  });%>
+    </table>
+  </body>
+</html>
